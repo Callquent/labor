@@ -2,12 +2,12 @@
 
 import { ChangeEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import Logo from "@/components/Logo";
-import CandidatureCard from "@/components/CandidatureCard";
-import CandidatureDialog from "@/components/CandidatureDialog";
-import ChampSuggestions from "@/components/ChampSuggestions";
-import Onglets from "@/components/Onglets";
-import DateDialog, { type ModeDate } from "@/components/DateDialog";
+import Logo from "@/components/ui/Logo";
+import CandidatureCard from "@/components/candidatures/CandidatureCard";
+import CandidatureDialog from "@/components/candidatures/CandidatureDialog";
+import ChampSuggestions from "@/components/ui/ChampSuggestions";
+import Onglets from "@/components/layout/Nav";
+import DateDialog, { type ModeDate } from "@/components/candidatures/DateDialog";
 import { Candidature, ETAPES, Etape, RESULTATS, Resultat } from "@/types/candidature";
 import {
   aujourdhui,

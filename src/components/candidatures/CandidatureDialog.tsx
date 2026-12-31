@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { CSSProperties, FormEvent } from "react";
-import ChampSuggestions from "@/components/ChampSuggestions";
+import ChampSuggestions from "@/components/ui/ChampSuggestions";
 import { Candidature, CONTRATS, ETAPES, RESULTATS, Resultat } from "@/types/candidature";
 import {
   aujourdhui,

@@ -1,5 +1,5 @@
 import { Candidature } from "@/types/candidature";
-import { estCloturee } from "@/lib/utils";
+import { estCloturee } from "./utils";
 
 export type Recruteur = { nom: string; email: string; tel: string };
 

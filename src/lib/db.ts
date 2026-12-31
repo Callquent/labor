@@ -3,7 +3,7 @@ import path from "node:path";
 import { PrismaLibSql } from "@prisma/adapter-libsql";
 import { PrismaClient } from "@/generated/prisma/client";
 import { Candidature } from "@/types/candidature";
-import { nettoyer } from "@/lib/utils";
+import { nettoyer } from "./utils";
 
 // Base SQLite : dans DATA_DIR (fourni par le hub, conservé lors des mises à jour), sinon ./data en développement
 const dossier = process.env.DATA_DIR || path.join(process.cwd(), "data");

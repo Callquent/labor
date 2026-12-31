@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 import Link from "next/link";
-import Logo from "@/components/Logo";
-import Onglets from "@/components/Onglets";
+import Logo from "@/components/ui/Logo";
+import Onglets from "@/components/layout/Nav";
 import { Candidature } from "@/types/candidature";
 import { ETAPE_COULEUR, formatDateHeure, libelleDate, nettoyer } from "@/lib/utils";
 import { Entreprise, grouperParEntreprise, libelleEffectif } from "@/lib/entreprises";
