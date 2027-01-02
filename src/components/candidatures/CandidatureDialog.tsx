@@ -26,7 +26,7 @@ type Props = {
 };
 
 const COULEUR_RESULTAT: Record<Resultat, string> = {
-  "En attente": "#64748b",
+  "En attente": "#676a7a",
   "Accepté": "#15803d",
   "Refusé": "#b91c1c",
 };

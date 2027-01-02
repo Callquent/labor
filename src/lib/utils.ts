@@ -1,8 +1,8 @@
 import { Candidature, CONTRATS, ETAPES, Etape, RESULTATS } from "@/types/candidature";
 
 export const ETAPE_COULEUR: Record<Etape, string> = {
-  "Je dois postuler": "#64748b",
-  "Postulé": "#2563eb",
+  "Je dois postuler": "#676a7a",
+  "Postulé": "#4a56b4",
   "Je relance": "#d97706",
   "Entretien": "#7c3aed",
   "Finalisation": "#be185d",
